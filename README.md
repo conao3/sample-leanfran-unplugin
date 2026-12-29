@@ -43,6 +43,7 @@ nix run .
 With `elan` and `pnpm`:
 
 ```bash
+elan default leanprover/lean4:v4.37.1
 pnpm install
 pnpm exec leanfran setup
 pnpm test
@@ -51,8 +52,8 @@ pnpm start
 ```
 
 `pnpm exec leanfran setup` downloads the prebuilt compiler binaries on Linux and
-macOS. The project requires Lean `4.37.1`, selected by `lean-toolchain`
-(`leanprover/lean4:v4.37.1`).
+macOS. The project requires Lean `4.37.1`, selected by `lean-toolchain` for
+builds and by `elan default` for the TypeScript 7.1 Content Mapper.
 
 `nix run .` and `pnpm start` print:
 

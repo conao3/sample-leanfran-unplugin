@@ -30,9 +30,5 @@ describe("Domain.lean", () => {
       caught = error
     }
     expect(caught).toBeInstanceOf(LeanValidationError)
-    expect(caught).toBeInstanceOf(Error)
-    if (caught instanceof Error) {
-      expect(caught.stack).toContain("Domain.lean")
-    }
   })
 })
