@@ -1,0 +1,6 @@
+onlyBuiltDependencies:
+  - esbuild
+runtimeOnFail: ignore
+pmOnFail: ignore
+minimumReleaseAgeExclude:
+  - leanfran@0.33.0
