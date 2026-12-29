@@ -34,7 +34,7 @@ Lean edits.
 With Nix:
 
 ```bash
-git clone [https://github.com/conao3/sample-leanfran-unplugin.git](https://github.com/conao3/sample-leanfran-unplugin.git)
+git clone https://github.com/conao3/sample-leanfran-unplugin.git
 cd sample-leanfran-unplugin
 nix develop --command make check
 nix run .
