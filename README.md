@@ -1,23 +1,8 @@
-<p align="center">
-  <img src="docs/assets/banner.png" alt="sample-leanfran-unplugin: Bundle and test .lean files directly in Vite and Vitest" width="880">
-</p>
-
-<h1 align="center">sample-leanfran-unplugin</h1>
-
+<p align="center"><img src="docs/assets/banner.png" alt="sample-leanfran-unplugin: Bundle and test .lean files directly in Vite and Vitest" width="880"></p>
 <p align="center"><strong>Bundle and test .lean files directly in Vite and Vitest</strong></p>
-
-<p align="center">
-  <a href="https://github.com/conao3/sample-leanfran-unplugin/actions/workflows/ci.yml"><img src="https://github.com/conao3/sample-leanfran-unplugin/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache 2.0"></a>
-  <a href="lean-toolchain"><img src="https://img.shields.io/badge/Lean-v4.37.1-blue" alt="Lean 4.37.1"></a>
-  <a href="package.json"><img src="https://img.shields.io/badge/npm%20leanfran-v0.33.0-blue" alt="npm leanfran 0.33.0"></a>
-</p>
-
-<p align="center">
-  <a href="#quick-start">Quick start</a> |
-  <a href="#concrete-diagnostics">Diagnostics</a> |
-  <a href="#development">Development</a>
-</p>
+<p align="center"><a href="https://github.com/conao3/sample-leanfran-unplugin/actions/workflows/ci.yml"><img src="https://github.com/conao3/sample-leanfran-unplugin/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/sample-leanfran-unplugin" alt="License: Apache-2.0"></a> <a href="lean-toolchain"><img src="https://img.shields.io/badge/Lean-v4.37.1-blue" alt="Lean v4.37.1"></a> <a href="package.json"><img src="https://img.shields.io/badge/npm%20leanfran-v0.33.0-blue" alt="npm leanfran v0.33.0"></a> <a href="https://github.com/conao3/sample-leanfran-unplugin/stargazers"><img src="https://img.shields.io/github/stars/conao3/sample-leanfran-unplugin?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#quick-start">Quick start</a> | <a href="#concrete-diagnostics">Diagnostics</a> | <a href="#development">Development</a> | <a href="#license">License</a></p>
+<h1>sample-leanfran-unplugin</h1>
 
 TypeScript 7.1 Content Mappers let `tsc` and editors type-check a direct
 `import { twice } from "./Domain.lean"`, jump to `.lean` definitions, and show
